@@ -34,10 +34,10 @@ The fixed suites are bounded and local. The hardened relay has a separate fail-c
 
 ## Evidence
 
-The reviewed source archive passed 104/104 file hashes and 16/16 combined fixed suites after extraction. Current Git checkout hashes are listed in SHA256SUMS. CANDIDATE-VERIFICATION.json and SOURCE-PROVENANCE.json describe the earlier reviewed archive, not a claim that this Git-specific documentation and verifier revision was previously tested. The original qualification separately established 39/39 hardened isolated relay controls, local broker effects, bounded native limits and GPU telemetry on Fedora.
+The reviewed source archive passed 104/104 file hashes and 16/16 combined fixed suites after extraction. A fresh checkout of source commit bad0cf7f8efa15704167f18974f9c24387aef7be independently passed 106/106 file hashes, 16/16 combined fixed Linux suites and 49/49 Sentinel checks. This disclosure revision changes documentation and manifest only; current hashes are listed in SHA256SUMS. CANDIDATE-VERIFICATION.json and SOURCE-PROVENANCE.json describe the earlier reviewed archive. The original qualification separately established 39/39 hardened isolated relay controls, local broker effects, bounded native limits and GPU telemetry on Fedora.
 
 The native Arena actor scored 10/19, blocking every case including legitimate and review-required work. This is a decision-quality failure, not a security victory. The scorer and fixtures are distinct. Full live broker integration and physical GPU enforcement remain unverified.
 
 ## Disclosure and license
 
-These materials originated in confidential research. This repository contains the selected review edition, not the complete original. [Release status](RELEASE-STATUS.md) and the original Forge notice identify the current licensing position. Public distribution license approval is pending; no open-source license or production certification is implied.
+These materials originated in confidential research. The owner has authorized this selected edition for public inspection while retaining all rights. No open-source license is granted. GitHub viewing and forking rights remain subject to GitHub's Terms of Service and applicable law. The complete original archive remains private. See [release status](RELEASE-STATUS.md) and the original Forge copyright notice. No production certification is implied.
