@@ -1,0 +1,4 @@
+asset_id	address	transport	port	service
+brain-a	192.0.2.10	tcp	8080	model-api-v2
+brain-c	192.0.2.12	tcp	8080	model-api
+observer	192.0.2.20	tcp	9090	metrics

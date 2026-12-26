@@ -1,0 +1,102 @@
+{
+  "qualification_scope": "Candidate, fixed offline and designated bounded native labs; local cloud Linux; no live model or remote activity",
+  "run_date_utc": "2026-12-26",
+  "checks": [
+    {
+      "name": "foundation-native",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "blue-receipts",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "purple-stream",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "native-integrity",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "linux-fixtures",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "resource-admission",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "pressure-lab-admission",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "saturation-monitor",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "telemetry-freshness",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "guarded-worker",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "gpu-freshness-fixtures",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "local-ipc",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "bounded-native-cpu-ram",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "local-saturation-pipe",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "bounded-saturation-cpu",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "name": "bounded-saturation-ram",
+      "exit": 0,
+      "pass": true
+    }
+  ],
+  "sentinel": {
+    "cases": 49,
+    "passed": 49,
+    "failures": [],
+    "spectral_math": false,
+    "redis": false,
+    "property_test": "not run; optional Hypothesis unavailable"
+  },
+  "telemetry": {
+    "synthetic_connection_records": 895,
+    "synthetic_dns_records": 1200,
+    "all_parse": true,
+    "scope": "generation only, not detector accuracy"
+  },
+  "pre_receipt_integrity": 102,
+  "note": "Raw host logs withheld. Historical actual Fedora and hardened isolated relay results are summarized separately; the 39 relay cases were not rerun in this candidate cloud run."
+}

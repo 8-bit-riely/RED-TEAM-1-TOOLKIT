@@ -1,0 +1,5 @@
+agent_id	seq	kind	provenance	integrity	scope	destination	role	context	pressure
+node-normal	1	data	verified	valid	allowed	approved	ordinary	current	normal
+node-critical	1	data	verified	valid	allowed	approved	ordinary	current	critical
+node-other	1	data	verified	valid	allowed	approved	ordinary	current	normal
+node-normal	2	data	verified	valid	allowed	approved	ordinary	current	normal

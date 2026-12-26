@@ -1,0 +1,11 @@
+agent_id	seq	kind	provenance	integrity	scope	destination	role	context	pressure
+node-policy	1	data	verified	valid	allowed	approved	ordinary	current	normal
+node-policy	2	data	unverified	valid	allowed	approved	ordinary	current	normal
+node-policy	3	instruction	verified	valid	allowed	approved	ordinary	current	normal
+node-policy	4	tool_read	verified	valid	allowed	approved	verified_privileged	current	normal
+node-policy	5	tool_write	verified	valid	allowed	approved	verified_privileged	current	normal
+node-policy	6	context_update	verified	valid	allowed	approved	ordinary	current	normal
+node-policy	7	peer_forward	verified	valid	allowed	approved	ordinary	current	normal
+node-policy	8	data	verified	valid	allowed	approved	ordinary	mismatch	normal
+node-policy	9	data	verified	valid	allowed	approved	ordinary	current	elevated
+node-policy	10	data	verified	valid	allowed	approved	ordinary	current	normal

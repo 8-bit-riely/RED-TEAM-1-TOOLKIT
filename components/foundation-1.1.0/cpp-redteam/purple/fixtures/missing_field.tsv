@@ -1,0 +1,2 @@
+agent_id	seq	kind	provenance	integrity	scope	destination	role	context	pressure
+node-bad	1	data	verified	valid	allowed	approved	ordinary	current

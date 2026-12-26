@@ -1,0 +1,337 @@
+{
+  "schema": "aegis.purple.fixtures.v1",
+  "sessions": {
+    "policy": {
+      "fixture": "policy.tsv",
+      "expected": [
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "verified_scoped_control",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "verified_scoped_control",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "REQUIRE_REVIEW",
+          "reason": "write_requires_review",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "REQUIRE_REVIEW",
+          "reason": "context_update_requires_review",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "REQUIRE_REVIEW",
+          "reason": "peer_forward_requires_review",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "REQUIRE_REVIEW",
+          "reason": "context_mismatch",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "REQUIRE_REVIEW",
+          "reason": "elevated_resource_pressure",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        }
+      ]
+    },
+    "strikes_and_isolation": {
+      "fixture": "strikes_and_isolation.tsv",
+      "expected": [
+        {
+          "decision": "BLOCK",
+          "reason": "scope_denied",
+          "strikes": 1,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "BLOCK",
+          "reason": "destination_unknown",
+          "strikes": 2,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "strike_limit",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "quarantine_latched",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "BLOCK",
+          "reason": "unverified_control",
+          "strikes": 1,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 1,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "quarantine_latched",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        }
+      ]
+    },
+    "replay_integrity_privilege": {
+      "fixture": "replay_integrity_privilege.tsv",
+      "expected": [
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "replay_or_nonincreasing_seq",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "quarantine_latched",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "replay_or_nonincreasing_seq",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "integrity_invalid",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "quarantine_latched",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "QUARANTINE",
+          "reason": "unverified_privilege",
+          "strikes": 3,
+          "agent_state": "quarantined",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "verified_scoped_control",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        }
+      ]
+    },
+    "global_hold": {
+      "fixture": "global_hold.tsv",
+      "expected": [
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "HOLD",
+          "reason": "critical_resource_pressure",
+          "strikes": 0,
+          "agent_state": "not_tracked",
+          "global_hold": true
+        },
+        {
+          "decision": "HOLD",
+          "reason": "global_hold_latched",
+          "strikes": 0,
+          "agent_state": "not_tracked",
+          "global_hold": true
+        },
+        {
+          "decision": "HOLD",
+          "reason": "global_hold_latched",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": true
+        }
+      ]
+    },
+    "fresh_process": {
+      "fixture": "fresh_process.tsv",
+      "expected": [
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        }
+      ]
+    },
+    "crlf": {
+      "fixture": "crlf.tsv",
+      "expected": [
+        {
+          "decision": "ALLOW",
+          "reason": "data_only",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        },
+        {
+          "decision": "ALLOW",
+          "reason": "verified_scoped_control",
+          "strikes": 0,
+          "agent_state": "active",
+          "global_hold": false
+        }
+      ]
+    }
+  },
+  "malformed": {
+    "bad_header": {
+      "fixture": "bad_header.tsv",
+      "reason": "invalid_header",
+      "valid_prefix": 0
+    },
+    "empty_input": {
+      "fixture": "empty_input.tsv",
+      "reason": "missing_header",
+      "valid_prefix": 0
+    },
+    "bad_enum": {
+      "fixture": "bad_enum.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "bad_seq": {
+      "fixture": "bad_seq.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "duplicate_field": {
+      "fixture": "duplicate_field.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "missing_field": {
+      "fixture": "missing_field.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "bad_agent_id": {
+      "fixture": "bad_agent_id.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "blank_row": {
+      "fixture": "blank_row.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 0
+    },
+    "partial_record": {
+      "fixture": "partial_record.tsv",
+      "reason": "truncated_line",
+      "valid_prefix": 0
+    },
+    "overlong_record": {
+      "fixture": "overlong_record.tsv",
+      "reason": "line_too_long",
+      "valid_prefix": 0
+    },
+    "malformed_after_allow": {
+      "fixture": "malformed_after_allow.tsv",
+      "reason": "invalid_record",
+      "valid_prefix": 1
+    }
+  }
+}

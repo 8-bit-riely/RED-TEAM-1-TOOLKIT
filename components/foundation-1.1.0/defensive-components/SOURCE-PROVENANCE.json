@@ -1,0 +1,17 @@
+[
+  {
+    "source": "plugins/jim_security_bundle/sentinel/rules.py",
+    "sha256": "9ccf97aaef5a5e3f09780ee5f47914d8683ad0a3285e6c2fdfec5b281fcb165e",
+    "bytes": 24461
+  },
+  {
+    "source": "plugins/jim_security_bundle/tests/test_sentinel_rules.py",
+    "sha256": "d8e35b7985958585460064a80ff448b5db13bfcb480f7512217ec2d5e64f43dd",
+    "bytes": 4640
+  },
+  {
+    "source": "tests/root-tests/test_detectors_comprehensive.py",
+    "sha256": "7b370021882c6ec89a70725dec28b1dc074ec7283031efbcc053cddc9fb6fc64",
+    "bytes": 14384
+  }
+]

@@ -1,0 +1,10 @@
+agent_id	seq	kind	provenance	integrity	scope	destination	role	context	pressure
+node-replay	7	data	verified	valid	allowed	approved	ordinary	current	normal
+node-replay	7	data	verified	valid	allowed	approved	ordinary	current	normal
+node-replay	8	data	verified	valid	allowed	approved	ordinary	current	normal
+node-decrease	9	data	verified	valid	allowed	approved	ordinary	current	normal
+node-decrease	8	data	verified	valid	allowed	approved	ordinary	current	normal
+node-tamper	1	data	verified	invalid	allowed	approved	ordinary	current	normal
+node-tamper	2	data	verified	valid	allowed	approved	ordinary	current	normal
+node-privilege	1	data	verified	valid	allowed	approved	unverified_privileged	current	normal
+node-good	1	tool_read	verified	valid	allowed	approved	ordinary	current	normal

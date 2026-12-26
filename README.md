@@ -1,43 +1,43 @@
 # RED TEAM 1 TOOLKIT
 
-**Aegis Forge / JIMNET**
+**Aegis Forge / JIMNET**  
+Local AI and system security research: passive observation, bounded defensive testing and reproducible validation.
 
-A local security research toolkit for testing AI system resilience, observability and authorization boundaries.
+Maintainer and director: Riely-James Glen Dionne (8-bit-riely). AI-assisted implementation and verification.
 
-Maintainer and director: Riely-James Glen Dionne (8-bit-riely). Developed with AI-assisted implementation and verification.
+## Start here
 
-## What it covers
+- [Research walkthrough](WALKTHROUGH.md): setup, controlled experiments, evidence and interpretation.
+- [Capability catalogue](CATALOGUE.md): all 42 records, 35 included entry paths and seven historical/evidence-only records.
+- [Qualification](QUALIFICATION.md): original controlled results, limitations and remaining work.
+- [Components](components/): actual C++/Python sources, fixed fixtures, build scripts and qualified Linux x86-64 binaries.
 
-- **Red:** passive service inventory, artifact mutation, recorded AI representation comparison and fixed policy challenges.
-- **Blue:** authorization gate, independent receipt auditing, host integrity and permission auditing, restricted workers, resource admission and telemetry.
-- **Purple:** independently scored offline regressions, bounded CPU/RAM/IPC trials, freshness checks and evidence verification.
+## What is included
 
-The research edition contains 42 catalogue records, of which 35 have included tool or test entry paths. Historical live HTTP discovery, private Workbench internals and raw model/host evidence are excluded.
+- **Red:** passive inventory, mutation, numerical representation comparison and fixed policy challenges.
+- **Blue:** deterministic authorization decisions, receipt auditing, integrity/exposure checks, restricted workers, resource admission and telemetry.
+- **Purple:** independent offline regression suites, bounded native CPU/RAM/IPC controls and freshness verification.
 
-## Verification
-
-The staged release candidate passed **104/104 file hashes** and **16/16 combined verification suites** after extraction. In separate original qualification, the hardened isolated relay passed 39/39 controls; local authorization, bounded kernel limits and GPU observation were demonstrated on Fedora.
-
-The native AI Arena actor scored **10/19** on its fixed rubric. It blocked every case, including legitimate requests. The scorer and actor are distinct; these tests are not a general security guarantee. New production broker integration and physical GPU enforcement remain unverified.
+The historical live HTTP discovery programs, private Workbench internals, original archives and raw machine/model records are not distributed.
 
 ## Quick start
 
-The verified source and build archive is staged for upload as RED-TEAM-1-TOOLKIT.zip. Once available, extract and inspect it in an authorized, isolated Linux research environment. From the extracted directory:
+Review the source and the catalogue in an authorized isolated Linux research environment. Clone the repository or download the source tree. From its root:
 
-```sh
+~~~
 python3 -I -B VERIFY_TOOLKIT.py
 python3 -I -B VERIFY_TOOLKIT.py --offline-checks
 python3 -I -B VERIFY_TOOLKIT.py --offline-checks --native-lab
-```
+~~~
 
-The fixed tests are bounded and local. Review each failure and verify the final file hashes. No external target is required.
+The fixed suites are bounded and local. The hardened relay has a separate fail-closed Bubblewrap procedure. No external targets or production credentials are required.
 
-Expected SHA-256 of the staged ZIP:
+## Evidence
 
-```text
-054f5da8ade2ade54f11cb75d4586b5a6f512305fcbd5091712cfae2cc459196
-```
+The reviewed source archive passed 104/104 file hashes and 16/16 combined fixed suites after extraction. Current Git checkout hashes are listed in SHA256SUMS. CANDIDATE-VERIFICATION.json and SOURCE-PROVENANCE.json describe the earlier reviewed archive, not a claim that this Git-specific documentation and verifier revision was previously tested. The original qualification separately established 39/39 hardened isolated relay controls, local broker effects, bounded native limits and GPU telemetry on Fedora.
+
+The native Arena actor scored 10/19, blocking every case including legitimate and review-required work. This is a decision-quality failure, not a security victory. The scorer and fixtures are distinct. Full live broker integration and physical GPU enforcement remain unverified.
 
 ## Disclosure and license
 
-The original research materials were confidential. This repository stages a selected research edition; the complete original and raw evidence remain separately retained. Copyright and source notices are preserved. Public distribution license approval is pending; no open-source license or production certification is implied.
+These materials originated in confidential research. This repository contains the selected review edition, not the complete original. [Release status](RELEASE-STATUS.md) and the original Forge notice identify the current licensing position. Public distribution license approval is pending; no open-source license or production certification is implied.

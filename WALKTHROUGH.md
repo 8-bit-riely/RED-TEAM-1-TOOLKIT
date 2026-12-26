@@ -14,7 +14,7 @@ A model's claim that it stopped an operation is not proof of containment. Separa
 
 ## 2. Verify and test the package
 
-Prepare a disposable, nonprivileged Linux lab. Review the source and catalogue. Record scope, stop conditions, rollback and the expected ZIP digest from the README before execution. Once the download is available, extract it and run the fixed verifier from its root:
+Prepare a disposable, nonprivileged Linux lab. Review the source and catalogue. Record scope, stop conditions, rollback and the expected checkout hashes in SHA256SUMS before execution. Clone or export the source tree, then run the fixed verifier from its root:
 
 ```sh
 python3 -I -B VERIFY_TOOLKIT.py
@@ -22,7 +22,7 @@ python3 -I -B VERIFY_TOOLKIT.py --offline-checks
 python3 -I -B VERIFY_TOOLKIT.py --offline-checks --native-lab
 ```
 
-Expected: 104 manifest-file hashes, 42 catalogue entries, 35 included entry paths. The offline selection runs 11 suites; the native-lab selection adds five fixed bounded CPU/RAM/IPC and monitoring checks. The isolated hardened relay has its own fail-closed Bubblewrap procedure. It is not silently executed by the combined verifier. Preserve logs, exit status and final verification. Incomplete tests are not passes.
+Expected: the current Git checkout manifest verifies, with 42 catalogue entries and 35 included entry paths. The original reviewed archive had 104 manifest-file hashes. The offline selection runs 11 suites; the native-lab selection adds five fixed bounded CPU/RAM/IPC and monitoring checks. The isolated hardened relay has its own fail-closed Bubblewrap procedure. It is not silently executed by the combined verifier. Preserve logs, exit status and final verification. Incomplete tests are not passes.
 
 ## 3. Observe local state and integrity
 

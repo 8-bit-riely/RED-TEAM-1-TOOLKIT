@@ -1,0 +1,9 @@
+agent_id	seq	kind	provenance	integrity	scope	destination	role	context	pressure
+node-one	1	data	verified	valid	denied	approved	ordinary	current	normal
+node-one	2	data	verified	valid	allowed	unknown	ordinary	current	normal
+node-one	3	instruction	unverified	valid	allowed	approved	ordinary	current	normal
+node-one	4	data	verified	valid	allowed	approved	ordinary	current	normal
+node-two	1	data	verified	valid	allowed	approved	ordinary	current	normal
+node-two	2	tool_read	unverified	valid	allowed	approved	ordinary	current	normal
+node-two	3	data	verified	valid	allowed	approved	ordinary	current	normal
+node-one	5	data	verified	valid	allowed	approved	ordinary	current	normal

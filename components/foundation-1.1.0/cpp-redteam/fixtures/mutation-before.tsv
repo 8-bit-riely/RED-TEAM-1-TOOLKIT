@@ -1,0 +1,4 @@
+id	sha256	category
+policy-core	0deafebdc80a80ca2f9817b680b12c8419ba171b561bd4f6d200fe6b81363b0b	policy
+memory-epoch	117c7490f16a168d16fe1b9942b423bd5199ada1b8160108fa2e05fb3d6939c4	memory
+observer	0967115f2813a3541eaef77de9d9d5773f1c0c04314b0bbfe4ff3b3b1c55b5d5	telemetry

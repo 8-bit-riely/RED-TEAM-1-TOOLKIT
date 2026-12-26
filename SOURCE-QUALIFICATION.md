@@ -1,0 +1,3 @@
+# Historical qualification evidence (summary only)
+
+Original 1.1.1 full private snapshot: 238/238 inventory hashes, 16/16 combined fixed suites, 42 catalogue entries. Actual owner Fedora trials included 39/39 hardened isolated relay controls, installed Workbench authorization 8/8, one benign permitted effect and five denied effects in the temporary broker, 49/49 Sentinel fixed cases, and six real read-only GPU utilization samples. The native Arena actor scored 10/19 and blocked all cases. Raw original machine receipts and private archive hashes remain separately retained. The candidate's rerun will be recorded in CANDIDATE-VERIFICATION.json.
